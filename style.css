@@ -1,0 +1,117 @@
+#caixotes-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px #99333326;
+  padding: 28px 28px 36px 28px;
+  max-width: 500px;
+  margin: 1px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.caixote-box {
+  position: relative;
+  background: #faf8f3bb;
+  border-radius: 10px;
+  box-shadow: 0 1px 8px #97393922;
+  padding: 18px 10px 10px 10px;
+  margin-bottom: 16px;
+}
+
+.caixote-box h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #b05252;
+  font-size: 1.08em;
+}
+
+.caixote-box .remover {
+  position: absolute;
+  top: 7px;
+  right: 9px;
+  width: 24px !important;
+  height: 24px !important;
+  padding: 0 !important;
+  min-width: unset;
+  min-height: unset;
+  background: #e3e3e3;
+  color: #b03c35;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.3em;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #97393918;
+  z-index: 10;
+  transition: background 0.18s, color 0.18s;
+}
+
+.caixote-box .remover:hover {
+  background: #b03c35;
+  color: #fff;
+}
+
+.caixote-box label,
+#caixotes-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #973939;
+  font-size: 1em;
+}
+
+.caixote-box input[type="text"],
+#caixotes-container input[type="number"] {
+  width: 100%;
+  max-width: 550px;
+  font-size: 1.17em;
+  padding: 8px 12px;
+  margin-bottom: 5px;
+  border-radius: 7px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  background: #f6f6f9;
+  transition: border-color 0.18s;
+}
+
+#caixotes-container button {
+  margin-top: 10px;
+  width: 100%;
+  background: #973939;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 0;
+  font-size: 1.09em;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #97393944;
+  transition: background 0.2s, transform 0.15s;
+}
+
+#caixotes-container button:hover {
+  background: #a52a2a;
+  transform: scale(1.03);
+}
+
+#resultado {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 24px #99333326;
+  padding: 28px 28px 36px 28px;
+  max-width: 590px;
+  margin: 20px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width: 600px) {
+  #caixotes-container,
+  .container {
+    max-width: 98vw;
+    min-height: auto;
+    padding: 16px 2vw;
+  }
+  .caixote-box input[type="text"],
+  #caixotes-container input[type="number"] {
+    max-width: 95vw;
+  }
+}
